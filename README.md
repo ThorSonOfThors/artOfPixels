@@ -1,2 +1,26 @@
 # artOfPixels
-This website implements SEO operations on a vue app that has unique reactive features in its draw tool page.This tool is dedicated to making good SVG icons for websites as well as making and enjoying pixel art creation and sharing.So in total it has: usefull drawing page, gallery page , my-gallery , profile managment, likes and comments for arts.
+
+A Vue-based web application for creating, editing and sharing pixel art and SVG icons.
+
+## Features
+- Interactive drawing tools
+- Public and personal artwork galleries
+- User profile management
+- Likes and comments on artwork
+- Search engine optimization (SEO)
+
+## Tech stack
+- Vue 3 and TypeScript
+- Pinia and Vue Router
+- Supabase
+- Vite
+
+## Demo
+https://artofpixels.vercel.app
+
+## Local development
+The application source is in the `drawing-app` directory.
+
+Run `npm install` and `npm run dev` from that directory. Use `npm run build` to create a production build.
+
+Supabase configuration is required for connected features. Verify deployment and backend configuration before production use.
